@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+```markdown
+# 🗞️ KRONIK — Portal Berita Experimental
 
-## Getting Started
+> Portal berita dengan desain Neo-Brutalism & Bento Grid. Sebuah eksperimen untuk mendobrak tampilan portal berita yang monoton.
 
-First, run the development server:
+---
+
+## ⚠️ Disclaimer
+
+**Project ini adalah project iseng.**
+
+KRONIK lahir dari ide experimental untuk membuktikan bahwa portal berita bisa terlihat **tegas, berani, dan berbeda** tanpa harus mengikuti kaidah desain web umum yang "aman" dan monoton.
+
+Jika Anda merasa desain ini:
+- Terlalu kontras
+- Border terlalu tebal
+- Shadow terlalu aneh
+- Layout terlalu asimetris
+
+**Itu memang sengaja.** Project ini bukan untuk production, bukan untuk klien konservatif. Ini adalah canvas eksperimen saya untuk mengeksplorasi kemungkinan desain di luar zona nyaman.
+
+Harap dimaklumi jika ada hal yang mengganggu kenyamanan Anda. 😊
+
+---
+
+## 🛠️ Tech Stack
+
+- **Next.js 15** — React framework dengan App Router
+- **Tailwind CSS v4** — Utility-first CSS
+- **React Icons** — Feather & Font Awesome icons
+- **Geist Font** — Typography modern
+
+---
+
+## 🚀 Cara Menjalankan
 
 ```bash
+# Install dependencies
+npm install
+
+# Jalankan development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Buka [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📁 Struktur Folder
 
-## Learn More
+```
+src/
+├── app/              # Next.js App Router
+├── components/       # UI components
+├── hooks/           # Custom React hooks
+└── lib/             # Utility functions
+```
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## ✨ Fitur
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- ✅ Breaking news ticker
+- ✅ Filter kategori & search
+- ✅ Bento Grid layout
+- ✅ Quick Read Modal
+- ✅ Dark mode
+- ✅ Responsive design
+- ✅ Keyboard navigation
+- ✅ Toast notifications
+- ✅ Newsletter subscription
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📬 Kontak
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Achmad Aldino**
+- 🌐 [achmaddino.dev](https://achmaddino.dev)
+- 💼 [LinkedIn](https://linkedin.com/in/achmaddino)
+- 🐙 [GitHub](https://github.com/achmaddino)
+
+---
+
+<div align="center">
+
+**Dibuat dengan ❤️ dan sedikit pemberontakan**
+
+*"Kadang aturan dibuat untuk dilanggar — tapi kalau dilanggar dengan alasan, itu namanya seni."*
+
+</div>
+```
