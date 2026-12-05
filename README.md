@@ -60,8 +60,7 @@ Buka [http://localhost:3000](http://localhost:3000) di peramban Anda.
 
 ## 📬 Kontak
 
-**Achmad Aldino** — [achmaddino.dev](https://achmaddino.dev) | [GitHub](https://github.com/achmaddino) | [LinkedIn](https://linkedin.com/in/achmaddino)
-
+**Achmad Aldino** — [Website](https://achmadaldino.my.id) | [GitHub](https://github.com/yozuk012) 
 ---
 
 <div align="center">
